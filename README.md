@@ -147,6 +147,8 @@ Based on [text](https://github.com/spicetify/spicetify-themes/tree/master/text) 
 
 Huge shoutout to the [Spicetify dev team](https://github.com/orgs/spicetify/people) for making an awesome platform, all the [maintainers/contributers](https://github.com/spicetify/cli/graphs/contributors) of Spicetify for always staying on top of things, and [Nam Anh](https://github.com/kyrie25) for the wonderful [Publishing to Marketplace](https://github.com/spicetify/marketplace/wiki/Publishing-to-Marketplace) documentation. Y'all rock <3
 
+Additional thanks to [uhAlexz](https://github.com/uhAlexz) for creating the original sonic dancing `.css` snippet.
+
 ## License
 This repository is licensed under the [Unlicense License](LICENSE) (do whatever u want idc)
 
